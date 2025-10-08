@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Slog</title>
+    <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+    <!-- ======= Sidebar Toggle (Checkbox Hack) ======= -->
+    <input type="checkbox" id="menu-toggle" />
+
+    <!-- ======= Header / Modern Navbar ======= -->
+    <header class="site-header">
+    <div class="navbar">
+
+        <!-- 왼쪽: 햄버거 + 브랜드 -->
+        <div class="nav-left">
+        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+            <span class="bars"></span>
+        </label>
+
+        <a class="brand" href="#">
+            <span class="dot"></span> Traces of Thoughts, Slog
+        </a>
+        </div>
+
+        <!-- 오른쪽: 상단 메뉴 (슬라이드 글라스 인디케이터 적용) -->
+        <nav class="nav" aria-label="주요 메뉴">
+        <a href="myblog.html">내 블로그</a>
+        <a href="search.html">검색</a>
+        <a href="notifications.html">알림</a>
+        </nav>
+
+    </div>
+    </header>
+
+
+    <!-- ======= Sidebar ======= -->
+    <aside class="sidebar" aria-label="사이드바 메뉴">
+        <div class="sidebar-header">
+        <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+        <label for="menu-toggle" class="btn" role="button" aria-label="닫기">닫기</label>
+        </div>
+        <nav class="sidebar-nav">
+        <a href="home.html"><img src="home_img.png" width="20px" height="20px">홈</a>
+        <a href="myblog.html"><img src="myblog_img.png" width="20px" height="20px">내 블로그</a>
+        <a href="write.html"><img src="write_img.png" width="20px" height="20px">글 작성</a>
+        <a href="search.html"><img src="search_img.png" width="20px" height="20px">검색</a>
+        <a href="neighbors.html"><img src="neighbors_img.png" width="20px" height="20px">이웃 관리</a>
+        <a href="notifications.html"><img src="notifications_img.png" width="20px" height="20px">알림</a>
+        <a href="authorizations.html"><img src="authorizations_img.png" width="20px" height="20px">로그인 / 회원가입</a>
+        </nav>
+    </aside>
+    <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+
+    <!-- ======= Main ======= -->
+    <main>
+        <section class="hero container">
+        <span class="neon-chip"><span class="b"></span>Every path leaves a story</span>
+        <h1>Welcome to Slog</h1>
+        <p>
+            Slog는 기존의 블로그 형식에서 벗어나, 오직 나를 위한 프라이빗한 기록 공간입니다.
+            <br>감정과 일상이 자연스럽게 흘러가며, 가장 가까운 친구와 나만의 이야기를 나눌 수 있는 새로운 감성 SNS.
+            <br>단순한 글쓰기 이상의 경험, 나의 흔적을 남기는 새로운 방식 — 그것이 Slog입니다.
+        </p>
+        <a class="btn" href="write.html">글 작성 시작하기</a>
+        </section>
+
+        <section class="container">
+            <h2 style="margin:10px 0 14px;">오늘의 추천 글</h2>
+            <div class="grid cards">
+
+                <article class="card neon-red">
+                <div class="card-inner">
+                    <!-- 앞면 -->
+                    <div class="card-front">
+                    <h3>@친구1</h3>
+                    <p class="muted">오늘은 정말 굉장한 하루였어!</p>
+                    </div>
+                    <!-- 뒷면(뒤집힌 상태에서 보임) -->
+                    <div class="card-back">
+                    <h3>@친구1</h3>
+                    <p>오늘은 정말 굉장한 하루였어!</p>
+                    </div>
+                </div>
+                </article>
+
+                <article class="card neon-yellow">
+                <div class="card-inner">
+                    <div class="card-front">
+                    <h3>@친구2</h3>
+                    <p>나의 포르투 여행 사진을 공유할게.<br>(사진첨부)</p>
+                    </div>
+                    <div class="card-back">
+                    <h3>@친구2</h3>
+                    <p>나의 포르투 여행 사진을 공유할게.<br>(사진첨부)</p>
+                    </div>
+                </div>
+                </article>
+
+                <article class="card neon-green">
+                <div class="card-inner">
+                    <div class="card-front">
+                    <h3>@친구3</h3>
+                    <p>어제 나의 아웃핏이야<br>(사진첨부)</p>
+                    </div>
+                    <div class="card-back">
+                    <h3>@친구3</h3>
+                    <p>어제 나의 아웃핏이야<br>(사진첨부)</p>
+                    </div>
+                </div>
+                </article>
+
+                <article class="card neon-blue">
+                <div class="card-inner">
+                    <div class="card-front">
+                    <h3>@친구4</h3>
+                    <p>요즘 사실 조금 우울한 일이 있어.</p>
+                    </div>
+                    <div class="card-back">
+                    <h3>@친구4</h3>
+                    <p>요즘 사실 조금 우울한 일이 있어.</p>
+                    </div>
+                </div>
+                </article>
+
+            </div>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        © 2025 Slog Team — Designed by Kim, Park, Yoo, Tak
+    </footer>
+</body>
+</html>
