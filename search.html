@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>검색 | Slog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= Sidebar Toggle ======= -->
+  <input type="checkbox" id="menu-toggle" />
+
+  <!-- ======= Header ======= -->
+  <header class="site-header">
+    <div class="navbar">
+      <div class="nav-left">
+        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+          <span class="bars"></span>
+        </label>
+        <a class="brand" href="home.html">
+          <span class="dot"></span> Traces of Thoughts, Slog
+        </a>
+      </div>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="myblog.html">내 블로그</a>
+        <a href="search.html" aria-current="page">검색</a>
+        <a href="notifications.html">알림</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======= Sidebar ======= -->
+  <aside class="sidebar" aria-label="사이드바 메뉴">
+    <div class="sidebar-header">
+      <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+      <label for="menu-toggle" class="btn" role="button" aria-label="닫기">닫기</label>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="home.html"><img src="home_img.png" width="20" height="20" alt="">홈</a>
+      <a href="myblog.html"><img src="myblog_img.png" width="20" height="20" alt="">내 블로그</a>
+      <a href="write.html"><img src="write_img.png" width="20" height="20" alt="">글 작성</a>
+      <a href="search.html"><img src="search_img.png" width="20" height="20" alt="">검색</a>
+      <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20" alt="">이웃 관리</a>
+      <a href="notifications.html"><img src="notifications_img.png" width="20" height="20" alt="">알림</a>
+      <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20" alt="">로그인 / 회원가입</a>
+    </nav>
+  </aside>
+  <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+
+  <!-- ======= Main ======= -->
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <span class="neon-chip"><span class="b"></span>Find your traces</span>
+      <h1>검색</h1>
+      <p class="muted">키워드, 태그, 작성 기간을 조합해 원하는 글을 빠르게 찾아보세요.</p>
+    </section>
+
+    <!-- 검색 폼 -->
+    <section class="container card" role="search" aria-label="글 검색">
+      <form action="#" method="get" class="form-grid" style="gap:14px;">
+        <div class="row">
+          <div class="field">
+            <label for="q">키워드</label>
+            <input id="q" name="q" class="input" type="search" placeholder="예) BCI, 스마트팜, 일상 회고" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="tag">태그</label>
+            <input id="tag" name="tag" class="input" type="text" placeholder="#AI #BCI #일상 ..." />
+            <p class="help">여러 태그는 공백으로 구분하세요.</p>
+          </div>
+          <div class="field">
+            <label for="cat">카테고리</label>
+            <select id="cat" name="cat" class="select">
+              <option value="">전체</option>
+              <option>일상</option>
+              <option>학습노트</option>
+              <option>프로젝트</option>
+              <option>리뷰</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="from">작성 시점(부터)</label>
+            <input id="from" name="from" class="input" type="date" />
+          </div>
+          <div class="field">
+            <label for="to">작성 시점(까지)</label>
+            <input id="to" name="to" class="input" type="date" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <span class="muted">빠른 필터:</span>
+            <a class="chip" href="#">최신</a>
+            <a class="chip" href="#">인기</a>
+            <a class="chip" href="#">공개</a>
+            <a class="chip" href="#">비공개</a>
+          </div>
+          <button type="submit" class="btn">검색</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- (샘플) 결과 섹션 -->
+    <section class="container" aria-live="polite" aria-busy="false">
+      <h2 style="margin:16px 0 12px;">검색 결과</h2>
+      <div class="grid cards">
+        <article class="card neon-red">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>BCI 시스템 구성요소 요약</h3>
+              <p class="muted">태그: #BCI #학습노트 · 2025-04-06</p>
+              <p>신호획득-특징추출-번역 알고리즘-출력장치-운용규약…</p>
+            </div>
+            <div class="card-back">
+              <h3>빠른 액션</h3>
+              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card neon-yellow">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>스마트팜 PRD v0.3</h3>
+              <p class="muted">태그: #스마트팜 #프로젝트 · 2025-03-30</p>
+              <p>센서/통신/모델 파이프라인 초안 및 KPI 정의…</p>
+            </div>
+            <div class="card-back">
+              <h3>빠른 액션</h3>
+              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card neon-blue">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>일상 회고: 러닝 루틴 리부트</h3>
+              <p class="muted">태그: #일상 · 2025-03-23</p>
+              <p>짧은 명상, 고정된 취침시간, 야식 줄이기…</p>
+            </div>
+            <div class="card-back">
+              <h3>빠른 액션</h3>
+              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Slog Team — Designed by Kim, Park, Yoo, Tak
+  </footer>
+</body>
+</html>

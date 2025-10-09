@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>내 블로그 | Slog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= Sidebar Toggle (Checkbox Hack) ======= -->
+  <input type="checkbox" id="menu-toggle" />
+
+  <!-- ======= Header / Modern Navbar ======= -->
+  <header class="site-header">
+    <div class="navbar">
+      <div class="nav-left">
+        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+          <span class="bars"></span>
+        </label>
+        <a class="brand" href="home.html">
+          <span class="dot"></span> Traces of Thoughts, Slog
+        </a>
+      </div>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="myblog.html" aria-current="page">내 블로그</a>
+        <a href="search.html">검색</a>
+        <a href="notifications.html">알림</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======= Sidebar ======= -->
+  <aside class="sidebar" aria-label="사이드바 메뉴">
+    <div class="sidebar-header">
+      <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+      <label for="menu-toggle" class="btn" role="button" aria-label="닫기">닫기</label>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="home.html"><img src="home_img.png" width="20" height="20" alt="">홈</a>
+      <a href="myblog.html"><img src="myblog_img.png" width="20" height="20" alt="">내 블로그</a>
+      <a href="write.html"><img src="write_img.png" width="20" height="20" alt="">글 작성</a>
+      <a href="search.html"><img src="search_img.png" width="20" height="20" alt="">검색</a>
+      <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20" alt="">이웃 관리</a>
+      <a href="notifications.html"><img src="notifications_img.png" width="20" height="20" alt="">알림</a>
+      <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20" alt="">로그인 / 회원가입</a>
+    </nav>
+  </aside>
+  <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+
+  <!-- ======= Main ======= -->
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <span class="neon-chip"><span class="b"></span>My space, my pace</span>
+      <h1>내 블로그</h1>
+      <p class="muted">프로필과 통계, 카테고리/태그별 탐색, 게시글 관리 액션을 한곳에서.</p>
+      <a class="btn" href="write.html">새 글 쓰기</a>
+    </section>
+
+    <!-- 2-컬럼 레이아웃 -->
+    <section class="container grid" style="grid-template-columns: 1fr 2fr; gap: var(--gap);">
+      <!-- Sidebar(좌) : 프로필/카테고리/태그 -->
+      <aside class="grid" style="gap: var(--gap);">
+        <!-- 프로필 카드 -->
+        <article class="card">
+          <header style="display:flex; align-items:center; gap:12px;">
+            <img src="avatar.png" alt="프로필 아바타" width="56" height="56" style="border-radius:50%; border:1px solid rgba(255,255,255,.15);" />
+            <div>
+              <h2 style="margin:0;">Anna Park</h2>
+              <p class="muted" style="margin:4px 0 0;">@annablog</p>
+            </div>
+          </header>
+          <div style="margin-top:14px;">
+            <p class="muted" style="line-height:1.6;">AI/BCI/스마트팜 관심. 일상과 배움을 기록합니다.</p>
+            <ul style="display:flex; gap:14px; list-style:none; padding:0; margin:12px 0 0;">
+              <li><strong>게시글</strong> 28</li>
+              <li><strong>이웃</strong> 12</li>
+              <li><strong>태그</strong> 9</li>
+            </ul>
+            <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="chip" href="write.html">초안함</a>
+              <a class="chip" href="#">설정</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카테고리 -->
+        <article class="card">
+          <h3 style="margin-top:0;">카테고리</h3>
+          <ul style="list-style:none; padding:0; margin:10px 0 0; display:grid; gap:8px;">
+            <li><a class="link" href="#">일상 (12)</a></li>
+            <li><a class="link" href="#">학습노트 (8)</a></li>
+            <li><a class="link" href="#">프로젝트 (5)</a></li>
+            <li><a class="link" href="#">리뷰 (3)</a></li>
+          </ul>
+        </article>
+
+        <!-- 태그 -->
+        <article class="card">
+          <h3 style="margin-top:0;">태그</h3>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
+            <a class="chip" href="#">#AI</a>
+            <a class="chip" href="#">#BCI</a>
+            <a class="chip" href="#">#스마트팜</a>
+            <a class="chip" href="#">#데이터구조</a>
+            <a class="chip" href="#">#일상</a>
+          </div>
+        </article>
+      </aside>
+
+      <!-- 본문(우) : 필터/정렬 + 게시글 카드 리스트 + 페이지네이션 -->
+      <section class="grid" style="gap: var(--gap);">
+        <!-- 필터/정렬 바 -->
+        <div class="card" role="group" aria-label="필터 및 정렬">
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="chip" href="#" aria-current="true">전체</a>
+              <a class="chip" href="#">게시</a>
+              <a class="chip" href="#">비공개</a>
+              <a class="chip" href="#">임시저장</a>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <span class="muted">정렬:</span>
+              <a class="chip" href="#">최신순</a>
+              <a class="chip" href="#">인기순</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 게시글 리스트 -->
+        <div class="grid cards">
+          <!-- 카드 1 -->
+          <article class="card neon-yellow">
+            <div class="card-inner">
+              <div class="card-front">
+                <h3>뇌-컴퓨터 인터페이스 읽기 노트</h3>
+                <p class="muted">2025-04-06 · 태그: #BCI #학습노트</p>
+                <p>Section 2 핵심 구성요소 요약과 오해 정리…</p>
+              </div>
+              <div class="card-back">
+                <h3>관리</h3>
+                <p><a class="link" href="#">편집</a> · <a class="link" href="#">삭제</a> · <a class="link" href="#">공개 전환</a></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 카드 2 -->
+          <article class="card neon-green">
+            <div class="card-inner">
+              <div class="card-front">
+                <h3>스마트팜 PRD v0.3</h3>
+                <p class="muted">2025-03-30 · 태그: #스마트팜 #프로젝트</p>
+                <p>센서 네트워크/데이터 파이프라인/알고리즘 후보…</p>
+              </div>
+              <div class="card-back">
+                <h3>관리</h3>
+                <p><a class="link" href="#">편집</a> · <a class="link" href="#">삭제</a> · <a class="link" href="#">비공개 전환</a></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 카드 3 -->
+          <article class="card neon-blue">
+            <div class="card-inner">
+              <div class="card-front">
+                <h3>일주일 회고: 집중 루틴 리셋</h3>
+                <p class="muted">2025-03-23 · 태그: #일상</p>
+                <p>짧은 명상/수면 고정/저녁 루틴으로 에너지 회복…</p>
+              </div>
+              <div class="card-back">
+                <h3>관리</h3>
+                <p><a class="link" href="#">편집</a> · <a class="link" href="#">삭제</a> · <a class="link" href="#">아카이브</a></p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 페이지네이션 -->
+        <nav class="card" aria-label="페이지 탐색" style="display:flex; justify-content:center; gap:8px; align-items:center;">
+          <a class="chip" href="#">&laquo; 이전</a>
+          <span class="chip" aria-current="true">1</span>
+          <a class="chip" href="#">2</a>
+          <a class="chip" href="#">3</a>
+          <a class="chip" href="#">다음 &raquo;</a>
+        </nav>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Slog Team — Designed by Kim, Park, Yoo, Tak
+  </footer>
+</body>
+</html>
