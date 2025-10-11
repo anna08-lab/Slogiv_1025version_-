@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <title>글 작성하기 - Slog</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    
     <style>
     * {
         margin: 0;
@@ -18,41 +20,23 @@
         min-height: 100vh;
     }
 
-    /* 상단 네비게이션 */
-    header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 20px 60px;
-        background: rgba(255, 255, 255, 0.05);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(8px);
+    /* 상단 네비게이션 공통 스타일 */
+    .site-header {
         position: sticky;
         top: 0;
         z-index: 10;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(8px);
+        padding: 20px 60px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    header h1 {
-        font-weight: 600;
-        font-size: 22px;
-        color: #fff;
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
     }
 
-    nav button {
-        background: rgba(255,255,255,0.08);
-        border: none;
-        border-radius: 20px;
-        color: #fff;
-        padding: 8px 16px;
-        margin-left: 10px;
-        cursor: pointer;
-        transition: all 0.25s ease;
-    }
-
-    nav button:hover {
-        background: rgba(255,255,255,0.25);
-        box-shadow: 0 0 8px #9e7bff, 0 0 16px #9e7bff66;
-    }
 
     /* 툴바 */
     .toolbar {
@@ -194,15 +178,42 @@
 </head>
 
 <body>
-    <header>
-    <h1>Traces of Thoughts, Slog</h1>
-    <nav>
-        <button onclick="location.href='home.html'">홈</button>
-        <button onclick="location.href='myblog.html'">내 블로그</button>
-        <button onclick="location.href='search.html'">검색</button>
-        <button onclick="location.href='notifications.html'">알림</button>
-    </nav>
+
+    <input type="checkbox" id="menu-toggle" />
+
+    <header class="site-header">
+    <div class="navbar">
+        <div class="nav-left">
+        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+            <span class="bars"></span>
+        </label>
+        <h3>Traces of Thoughts, Slog</h3>
+        </div>
+        <nav class="nav" aria-label="주요 메뉴">
+        <a href="myblog.html">내 블로그</a>
+        <a href="search.html">검색</a>
+        <a href="notifications.html">알림</a>
+        </nav>
+    </div>
     </header>
+
+    <aside class="sidebar" aria-label="사이드바 메뉴">
+    <div class="sidebar-header">
+        <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+        <label for="menu-toggle" class="btn" role="button">닫기</label>
+    </div>
+    <nav class="sidebar-nav">
+        <a href="home.html"><img src="home_img.png" width="20" height="20">홈</a>
+        <a href="myblog.html"><img src="myblog_img.png" width="20" height="20">내 블로그</a>
+        <a href="write.html"><img src="write_img.png" width="20" height="20">글 작성</a>
+        <a href="search.html"><img src="search_img.png" width="20" height="20">검색</a>
+        <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20">이웃 관리</a>
+        <a href="notifications.html"><img src="notifications_img.png" width="20" height="20">알림</a>
+        <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20">로그인 / 회원가입</a>
+    </nav>
+    </aside>
+
+    
 
     <!-- 툴바 -->
     <div class="toolbar">
