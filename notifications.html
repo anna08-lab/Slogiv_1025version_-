@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>알림 | Slog</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    main .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+    main .card p {
+      font-size: 0.93rem;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+    main .card .help {
+      font-size: 0.82rem;
+      opacity: 0.8;
+      margin-top: 6px;
+    }
+    main .card {
+      padding: 18px;
+    }
+    .actions .btn {
+      padding: 8px 14px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" />
+
+<header class="site-header">
+  <div class="navbar">
+    <div class="nav-left">
+      <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+        <span class="bars"></span>
+      </label>
+      <h3>Traces of Thoughts, Slog</h3>
+    </div>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="myblog.html">내 블로그</a>
+      <a href="search.html">검색</a>
+      <a href="notifications.html">알림</a>
+    </nav>
+  </div>
+</header>
+
+<aside class="sidebar" aria-label="사이드바 메뉴">
+  <div class="sidebar-header">
+    <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+    <label for="menu-toggle" class="btn" role="button">닫기</label>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="home.html"><img src="home_img.png" width="20" height="20">홈</a>
+    <a href="myblog.html"><img src="myblog_img.png" width="20" height="20">내 블로그</a>
+    <a href="write.html"><img src="write_img.png" width="20" height="20">글 작성</a>
+    <a href="search.html"><img src="search_img.png" width="20" height="20">검색</a>
+    <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20">이웃 관리</a>
+    <a href="notifications.html"><img src="notifications_img.png" width="20" height="20">알림</a>
+    <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20">로그인 / 회원가입</a>
+  </nav>
+</aside>
+
+<label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+
+<main>
+  <section class="hero container">
+    <span class="neon-chip"><span class="b"></span>Notifications</span>
+    <h1>새 알림</h1>
+    <p>이웃의 글, 댓글, 공지 소식을 한눈에 확인하세요 🔔</p>
+  </section>
+
+  <section class="container grid cards">
+    <div class="card neon-blue">
+      <h3>💬 새 댓글 및 좋아요</h3>
+      <p><strong>@friend1</strong> 님이 “하늘이 예뻤던 날”에 댓글을 남겼어요.</p>
+      <p><strong>@friend2</strong> 님이 “밤 산책의 기록”에 좋아요를 눌렀어요.</p>
+      <p class="help">2시간 전</p>
+    </div>
+
+    <div class="card neon-green">
+      <h3>👥 새 이웃 신청</h3>
+      <p><strong>@newuser</strong> 님이 이웃 추가를 요청했어요.</p>
+      <div class="actions">
+        <a href="#" class="btn">수락</a>
+        <a href="#" class="btn">거절</a>
+      </div>
+    </div>
+
+    <div class="card neon-yellow">
+      <h3>📰 공지사항</h3>
+      <p>Slog 10월 업데이트 완료 — 프로필 커버 커스터마이징 기능이 추가됐어요 ✨</p>
+      <p class="help">1일 전</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  © 2025 Slog Team — Designed by Kim, Park, Yoo, Tak
+</footer>
+</body>
+</html>
