@@ -736,3 +736,32 @@ body > footer{
     .write-editor input[type="text"]{ font-size: 24px; }
     .write-editor textarea{ height: 320px; }
 }
+
+
+/* === Post Toolbar (필터/정렬) === */
+.post-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 14px;
+  border-radius: var(--radius);
+  border:1px solid rgba(255,255,255,.12);
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+  box-shadow: var(--shadow);
+  margin-bottom: 12px; /* 목록과 간격 */
+}
+.post-toolbar .toolbar-left,
+.post-toolbar .toolbar-right{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+
+.post-toolbar .chip[aria-current="true"],
+.post-toolbar .chip.is-active{
+  outline:1px solid rgba(255,255,255,.28);
+}
+
+/* 좁은 화면 대응 */
+@media (max-width:640px){
+  .post-toolbar{ gap:10px; }
+  .post-toolbar .toolbar-right{ margin-left:auto; }
+}
