@@ -6,79 +6,158 @@
   <title>알림 | Slog</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-<input type="checkbox" id="menu-toggle" />
+  <!-- ======= Sidebar Toggle ======= -->
+  <input type="checkbox" id="menu-toggle" />
 
-<header class="site-header">
-  <div class="navbar">
-    <div class="nav-left">
-      <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
-        <span class="bars"></span>
-      </label>
-      <h3>Traces of Thoughts, Slog</h3>
-    </div>
-    <nav class="nav" aria-label="주요 메뉴">
-      <a href="myblog.html">내 블로그</a>
-      <a href="search.html">검색</a>
-      <a href="notifications.html">알림</a>
-    </nav>
-  </div>
-</header>
-
-<aside class="sidebar" aria-label="사이드바 메뉴">
-  <div class="sidebar-header">
-    <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
-    <label for="menu-toggle" class="btn" role="button">닫기</label>
-  </div>
-  <nav class="sidebar-nav">
-    <a href="home.html"><img src="home_img.png" width="20" height="20">홈</a>
-    <a href="myblog.html"><img src="myblog_img.png" width="20" height="20">내 블로그</a>
-    <a href="write.html"><img src="write_img.png" width="20" height="20">글 작성</a>
-    <a href="search.html"><img src="search_img.png" width="20" height="20">검색</a>
-    <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20">이웃 관리</a>
-    <a href="notifications.html"><img src="notifications_img.png" width="20" height="20">알림</a>
-    <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20">로그인 / 회원가입</a>
-  </nav>
-</aside>
-
-<label class="overlay" for="menu-toggle" aria-hidden="true"></label>
-
-<main>
-  <section class="hero container">
-    <span class="neon-chip"><span class="b"></span>Notifications</span>
-    <h1>새 알림</h1>
-    <p>이웃의 글, 댓글, 공지 소식을 한눈에 확인하세요 🔔</p>
-  </section>
-
-  <section class="container grid cards">
-    <div class="card neon-blue">
-      <h3>💬 새 댓글 및 좋아요</h3>
-      <p><strong>@friend1</strong> 님이 “하늘이 예뻤던 날”에 댓글을 남겼어요.</p>
-      <p><strong>@friend2</strong> 님이 “밤 산책의 기록”에 좋아요를 눌렀어요.</p>
-      <p class="help">2시간 전</p>
-    </div>
-
-    <div class="card neon-green">
-      <h3>👥 새 이웃 신청</h3>
-      <p><strong>@newuser</strong> 님이 이웃 추가를 요청했어요.</p>
-      <div class="actions">
-        <a href="#" class="btn">수락</a>
-        <a href="#" class="btn">거절</a>
+  <!-- ======= Header ======= -->
+  <header class="site-header">
+    <div class="navbar">
+      <div class="nav-left">
+        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
+          <span class="bars"></span>
+        </label>
+        <a class="brand" href="home.html">
+          <span class="dot"></span> Traces of Thoughts, Slog
+        </a>
       </div>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="myblog.html">내 블로그</a>
+        <a href="search.html">검색</a>
+        <a href="notifications.html" aria-current="page">알림</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="card neon-yellow">
-      <h3>📰 공지사항</h3>
-      <p>Slog 10월 업데이트 완료 — 프로필 커버 커스터마이징 기능이 추가됐어요 ✨</p>
-      <p class="help">1일 전</p>
+  <!-- ======= Sidebar ======= -->
+  <aside class="sidebar" aria-label="사이드바 메뉴">
+    <div class="sidebar-header">
+      <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
+      <label for="menu-toggle" class="btn" role="button">닫기</label>
     </div>
-  </section>
-</main>
+    <nav class="sidebar-nav">
+      <a href="home.html"><img src="home_img.png" width="20" height="20" alt="">홈</a>
+      <a href="myblog.html"><img src="myblog_img.png" width="20" height="20" alt="">내 블로그</a>
+      <a href="write.html"><img src="write_img.png" width="20" height="20" alt="">글 작성</a>
+      <a href="search.html"><img src="search_img.png" width="20" height="20" alt="">검색</a>
+      <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20" alt="">이웃 관리</a>
+      <a href="notifications.html" aria-current="page"><img src="notifications_img.png" width="20" height="20" alt="">알림</a>
+      <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20" alt="">로그인 / 회원가입</a>
+    </nav>
+  </aside>
 
-<footer class="site-footer">
-  © 2025 Slog Team — Designed by Kim, Park, Yoo, Tak
-</footer>
+  <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+
+  <!-- ======= Main ======= -->
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <span class="neon-chip"><span class="b"></span>Notifications</span>
+      <h1>새 알림</h1>
+      <p class="muted">이웃의 글, 댓글, 공지 소식을 한눈에. </p>
+    </section>
+
+    <!-- 알림 카드 리스트 -->
+    <section class="container grid cards" style="gap: var(--gap); margin-top: 24px;">
+
+      <!-- 새 댓글 및 좋아요 -->
+      <article class="card neon-blue" style="padding: 20px;">
+        <h3 style="margin-bottom:10px;">💬 새 댓글 및 좋아요</h3>
+        <p><strong>@friend1</strong> 님이 <em>“하늘이 예뻤던 날”</em>에 댓글을 남겼어요.</p>
+        <p><strong>@friend2</strong> 님이 <em>“밤 산책의 기록”</em>에 좋아요를 눌렀어요.</p>
+        <p class="help" style="margin-top:10px;">2시간 전</p>
+      </article>
+
+      <!-- 새 이웃 신청 -->
+      <article class="card neon-green" style="padding: 20px;">
+        <h3 style="margin-bottom:10px;">👥 새 이웃 신청</h3>
+        <p><strong>@newuser</strong> 님이 이웃 추가를 요청했어요.</p>
+        <div style="display:flex; justify-content:center; gap:12px; margin-top:16px;">
+         <a href="#" class="btn" style="width:90px; min-width:auto; padding:10px 0; text-align:center;">수락</a>
+         <a href="#" class="btn" style="width:90px; min-width:auto; padding:10px 0; text-align:center;">거절</a>
+        </div>
+
+      </article>
+
+      <!-- 공지사항 -->
+      <article class="card neon-yellow" style="padding: 20px;">
+        <h3 style="margin-bottom:10px;">📰 공지사항</h3>
+        <p>Slog 10월 업데이트 완료 🎉</p>
+        <p>프로필 커버 커스터마이징 기능이 추가됐어요 ✨</p>
+        <p class="help" style="margin-top:10px;"></p>1일 전</p>
+      </article>
+    </section>
+
+    <!-- 오늘의 추천 글 -->
+    <section class="container" style="margin-top:40px;">
+      <h2 style="margin: 0 0 16px;">오늘의 추천 글</h2>
+      <div class="grid cards">
+
+        <article class="card neon-red">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>@친구1</h3>
+              <p class="muted">“친구1의 새 블로그 글 제목”</p>
+            </div>
+            <div class="card-back">
+              <h3>@친구1</h3>
+              <p>친구1이 작성한 내용 요약</p>
+              <a class="card-cta" href="neighbor.html?user=friend1">보러가기 &gt;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card neon-yellow">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>@친구2</h3>
+              <p class="muted">“친구2의 새 블로그 글 제목”</p>
+            </div>
+            <div class="card-back">
+              <h3>@친구2</h3>
+              <p>친구2가 작성한 내용</p>
+              <a class="card-cta" href="neighbor.html?user=friend2">보러가기 &gt;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card neon-green">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>@친구3</h3>
+              <p class="muted">“친구3의 새 블로그 글 제목”</p>
+            </div>
+            <div class="card-back">
+              <h3>@친구3</h3>
+              <p>친구3이 작성한 내용</p>
+              <a class="card-cta" href="neighbor.html?user=friend3">보러가기 &gt;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card neon-blue">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>@친구4</h3>
+              <p class="muted">“친구4의 새 블로그 글 제목”</p>
+            </div>
+            <div class="card-back">
+              <h3>@친구4</h3>
+              <p>친구4가 작성한 내용</p>
+              <a class="card-cta" href="neighbor.html?user=friend4">보러가기 &gt;</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Slog Team — Designed by Park, Kim, Tak, Yoo
+  </footer>
 </body>
 </html>
 
