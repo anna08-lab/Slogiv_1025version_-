@@ -111,49 +111,19 @@
 
     <!-- (샘플) 결과 섹션 -->
     <section class="container" aria-live="polite" aria-busy="false">
-      <h2 style="margin:16px 0 12px;">검색 결과</h2>
-      <div class="grid cards">
-        <article class="card neon-red">
-          <div class="card-inner">
-            <div class="card-front">
-              <h3>BCI 시스템 구성요소 요약</h3>
-              <p class="muted">태그: #BCI #학습노트 · 2025-04-06</p>
-              <p>신호획득-특징추출-번역 알고리즘-출력장치-운용규약…</p>
-            </div>
-            <div class="card-back">
-              <h3>빠른 액션</h3>
-              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
-            </div>
-          </div>
-        </article>
+      <h2 style="margin:16px 0 12px;">검색 결과</h2> <br>
+       <!-- 3열 .grid.cards 대신 1열 .results-list -->
+  <div class="results-list">
+    <!-- 플립 구조 제거: .card-inner / .card-front / .card-back 사용 안 함 -->
+    <article class="card neon-yellow result-card">
+      <h3 class="title">
+        <a href="uploaded.html">가을 밤바다, 그리고 네온</a>
+      </h3>
+      <p class="meta">카테고리:일상 태그:#기록 #Slog · 2025-10-14</p>
+      <p class="excerpt">어쩌면 기록은 내일의 나에게 보내는 편지일지 몰라…</p>
+    </article>
 
-        <article class="card neon-yellow">
-          <div class="card-inner">
-            <div class="card-front">
-              <h3>스마트팜 PRD v0.3</h3>
-              <p class="muted">태그: #스마트팜 #프로젝트 · 2025-03-30</p>
-              <p>센서/통신/모델 파이프라인 초안 및 KPI 정의…</p>
-            </div>
-            <div class="card-back">
-              <h3>빠른 액션</h3>
-              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
-            </div>
-          </div>
-        </article>
-
-        <article class="card neon-blue">
-          <div class="card-inner">
-            <div class="card-front">
-              <h3>일상 회고: 러닝 루틴 리부트</h3>
-              <p class="muted">태그: #일상 · 2025-03-23</p>
-              <p>짧은 명상, 고정된 취침시간, 야식 줄이기…</p>
-            </div>
-            <div class="card-back">
-              <h3>빠른 액션</h3>
-              <p><a class="link" href="myblog.html">원문 열기</a> · <a class="link" href="#">공유</a></p>
-            </div>
-          </div>
-        </article>
+        
       </div>
     </section>
   </main>
