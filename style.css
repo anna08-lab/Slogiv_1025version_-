@@ -589,7 +589,12 @@ border-color: rgba(255,255,255,.24);
     background: rgba(255,255,255,.04);
     transition:.2s ease;
 }
-.chip:hover{ filter:brightness(1.08); transform: translateY(-1px); }
+.chip:hover{ 
+    filter:brightness(1.08);
+    background: rgba(255,255,255,.28);
+    box-shadow: 0 0 28px rgba(255,255,255,.28);
+    border-color: rgba(255,255,255,.28);
+}
 
         /* 모바일 */
 @media (max-width:560px){
