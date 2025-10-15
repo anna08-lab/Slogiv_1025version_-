@@ -49,21 +49,57 @@
 
   <!-- 메인 -->
   <main class="container" style="margin-top:40px;">
-    <h1 id="neighbors">이웃 목록</h1>
-    <p class="muted">현재 등록된 이웃을 확인하고 관리할 수 있습니다.</p>
+    <h1>이웃 관리</h1>
+    <p class="muted">이웃을 추가하거나 내 목록을 관리하세요.</p>
 
-    <section style="margin-top:24px;">
+    <!-- 🔹 1. 이웃 추가 섹션 -->
+    <section style="margin-top:30px;">
+      <h1>이웃 추가</h1>
+      <p class="muted">아이디로 검색하세요.</p>
+      <div style="display:flex; gap:10px; margin-top:10px;">
+        <input type="text" class="input" placeholder="아이디를 입력하세요." style="flex:1;">
+        <a href="#" class="btn">검색</a>
+      </div>
+
+      <!-- 🔹 검색 결과 -->
+      <div style="margin-top:20px;">
+        <h1 style="margin-bottom:10px;">검색 결과</h1>
+
+        <div class="notify-item">
+          <div class="notify-bar neon-blue"></div>
+          <div class="notify-content">
+            <p>👤 <strong>@blue_sky</strong></p>
+            <div class="notify-actions">
+              <label for="confirm-accept" class="btn-ghost small accept-btn">추가</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="notify-item">
+          <div class="notify-bar neon-green"></div>
+          <div class="notify-content">
+            <p>👤 <strong>@mint_leaf</strong></p>
+            <div class="notify-actions">
+              <label for="confirm-accept" class="btn-ghost small accept-btn">추가</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 2. 나의 이웃 목록 -->
+    <section style="margin-top:50px;">
+      <h1 id="neighbors">나의 이웃 목록</h1>
+      <p class="muted">등록된 이웃을 확인하고 관리하세요.</p>
 
       <!-- 이웃 1 -->
       <div class="notify-item">
-        <div class="notify-bar neon-blue"></div>
+        <div class="notify-bar neon-yellow"></div>
         <div class="notify-content">
-          <p>👤 <strong>@dreamer</strong></p>
+          <p>👤 <strong>@dreamer_inseo</strong></p>
           <div class="notify-actions">
             <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
-            <!-- 삭제(=accept) -->
             <label for="confirm-accept" class="btn-ghost small reject-btn">삭제</label>
-            <!-- 차단(=reject) -->
             <label for="confirm-reject" class="btn-ghost small reject-btn">차단</label>
           </div>
         </div>
@@ -71,9 +107,9 @@
 
       <!-- 이웃 2 -->
       <div class="notify-item">
-        <div class="notify-bar neon-green"></div>
+        <div class="notify-bar neon-red"></div>
         <div class="notify-content">
-          <p>👤 <strong>@snow</strong></p>
+          <p>👤 <strong>@jun_kyu</strong></p>
           <div class="notify-actions">
             <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
             <label for="confirm-accept" class="btn-ghost small reject-btn">삭제</label>
@@ -81,34 +117,18 @@
           </div>
         </div>
       </div>
-
-      <!-- 이웃 3 -->
-      <div class="notify-item">
-        <div class="notify-bar neon-yellow"></div>
-        <div class="notify-content">
-          <p>👤 <strong>@noonsongi</strong></p>
-          <div class="notify-actions">
-            <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
-            <label for="confirm-accept" class="btn-ghost small reject-btn">삭제</label>
-            <label for="confirm-reject" class="btn-ghost small reject-btn">차단</label>
-          </div>
-        </div>
-      </div>
-
     </section>
   </main>
 
-  <!-- ===== 모달 =====
-       CSS가 아래 두 ID에만 열기 규칙을 가지고 있으므로(체크 → 인접 .modal 노출),
-       동일 ID를 재사용하여 모든 행의 버튼이 모달을 열게 합니다. :contentReference[oaicite:2]{index=2}:contentReference[oaicite:3]{index=3}
-  -->
-  <!-- 삭제 확인(accept) -->
+  <!-- ===== 모달 영역 ===== -->
+
+  <!-- 추가/삭제 공용 모달 (수락 메시지) -->
   <input type="checkbox" id="confirm-accept" class="modal-toggle" />
   <div class="modal" data-modal="accept" aria-hidden="true">
     <label for="confirm-accept" class="modal-backdrop" aria-hidden="true"></label>
     <div class="modal-card" role="dialog" aria-modal="true">
-      <h3>선택한 이웃을 삭제하시겠습니까?</h3>
-      <p class="help">삭제 후에는 다시 추가해야 합니다.</p>
+      <h3>이웃 추가를 수락하시겠습니까?</h3>
+      <p class="help">수락 시 목록에 추가됩니다.</p>
       <div class="modal-actions">
         <a href="neighbors.html#neighbors" class="btn danger">예</a>
         <label for="confirm-accept" class="btn">아니오</label>
@@ -116,7 +136,7 @@
     </div>
   </div>
 
-  <!-- 차단 확인(reject) -->
+  <!-- 차단 모달 -->
   <input type="checkbox" id="confirm-reject" class="modal-toggle" />
   <div class="modal" data-modal="reject" aria-hidden="true">
     <label for="confirm-reject" class="modal-backdrop" aria-hidden="true"></label>
@@ -136,3 +156,4 @@
   </footer>
 </body>
 </html>
+
