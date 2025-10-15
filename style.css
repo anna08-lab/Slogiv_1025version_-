@@ -1,3 +1,6 @@
+/* =========================
+    Global / Theme
+   ========================= */
 :root{
     --bg:#1a1a27;
     --panel:#1d202b;
@@ -47,12 +50,47 @@ html,body{
 /* 슬라이드/페이드 애니메이션을 주기 위한 전환 */
 .site-header, main, footer{ transition: transform .3s ease, opacity .3s ease; }
 
+/* ===== Sticky Header ===== */
+.site-header{
+    position: sticky;
+    top: 0;
+    z-index: 800;                       /* 헤더는 중간층 */
+    background: rgba(10,12,18,.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,.10);
+}
+
+/* 얇은 네온 구분선(선택 사항, 더 또렷하게 하고 싶을 때) */
+.site-header::after{
+    content:"";
+    position:absolute;
+    left:0; right:0; bottom:-1px;
+    height:1px;
+    pointer-events:none;
+    background: var(--muted); opacity:.06;
+}
+
+/* 헤더 높이를 일정하게(점프 방지) */
+.navbar{
+  min-height: 64px;          /* 필요시 조절 */
+}
+.overlay{
+    position: fixed;
+    inset: 0;
+    z-index: 900;                       /* 헤더(800)보다 위, 사이드바(1000)보다 아래 */
+    background: rgba(0,0,0,.45);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+}
+
 /* 토글 ON 상태 */
 #menu-toggle:checked ~ .sidebar{ transform: translateX(0); }
 #menu-toggle:checked ~ .overlay{ opacity:1; pointer-events:auto; }
 
 /* 본문(헤더/메인/푸터) 오른쪽으로 밀기 + 반투명 처리 */
-#menu-toggle:checked ~ .site-header,
+#menu-toggle:checked ~ .site-header {pointer-events: none;}
 #menu-toggle:checked ~ main,
 #menu-toggle:checked ~ footer{
     transform: translateX((var(--sidebar-w)));
@@ -157,15 +195,17 @@ html,body{
 :root{ --sidebar-w: 320px; }           /* 필요하면 300~360px로 조절 */
 
 .sidebar{
-    position:fixed; inset:0 auto 0 0;
-    width:var(--sidebar-w); max-width:86vw; z-index:30;
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: var(--sidebar-w);
+    max-width: 86vw;
+    z-index: 1000;                      /* ← 헤더/오버레이보다 위 */
     transform: translateX(calc(var(--sidebar-w) * -1));
     transition: transform .3s ease;
-    /* 불투명에 가까운 글라스 느낌 */
-    background: rgba(10,12,18,.98);      /* ⬅ 거의 불투명 */
-    border-right:1px solid rgba(255,255,255,.10);
+    background: rgba(10,12,18,.98);
+    border-right: 1px solid rgba(255,255,255,.10);
     box-shadow: 0 0 24px rgba(0,0,0,.55);
-    display:flex; flex-direction:column;
+    display: flex; flex-direction: column;
 }
 
 .sidebar-header{
@@ -252,8 +292,8 @@ html,body{
     color:var(--ink);
     border-radius:12px;
     border:1px solid rgba(255,255,255,.12);
-    background: linear-gradient(90deg, rgba(255,43,74,.22), rgba(79,211,255,.22));
-    box-shadow: 0 0 18px rgba(79,211,255,.18);
+    background: none;
+    box-shadow: 0 0 18px rgba(220, 246, 255, 0.306);
     font-weight:700;
     transition: transform .15s ease,
                 box-shadow .25s ease,
@@ -265,8 +305,8 @@ html,body{
 /* 호버: 밝기↑ + 네온 글로우 강화 */
 .btn:hover{
     transform: translateY(-1px) scale(1.02);
-    background: linear-gradient(90deg, rgba(255,43,74,.46), rgba(79,211,255,.46)); /* 더 밝게 */
-    box-shadow: 0 0 28px rgba(79,211,255,.45), 0 0 18px rgba(255,43,74,.35);       /* 글로우 강화 */
+    background: linear-gradient(90deg, rgba(255, 136, 154, 0.255), rgba(157, 231, 255, 0.257)); /* 더 밝게 */
+    box-shadow: 0 0 28px rgba(147, 228, 255, 0.26), 0 0 18px rgba(255, 130, 149, 0.252);       /* 글로우 강화 */
     border-color: rgba(255,255,255,.28);
     filter: brightness(1.08) saturate(1.1);
 }
@@ -276,7 +316,6 @@ html,body{
     transform: translateY(0) scale(0.99);
     box-shadow: 0 0 16px rgba(79,211,255,.35);
 }
-
 
 /* demo cards colored edges */
 .card.neon-red{ border-color: rgba(255,43,74,.5); box-shadow:0 0 16px rgba(255,43,74,.28); }
