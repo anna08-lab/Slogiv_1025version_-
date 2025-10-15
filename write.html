@@ -46,15 +46,21 @@
 
     <!-- 툴바 -->
     <div class="toolbar">
-        <button class="tool-btn">📷 사진</button>
-        <button class="tool-btn">🎞️ 동영상</button>
-        <button class="tool-btn">📄 파일</button>
+        <button class="tool-btn"><input type="file"/></button>
         <button class="tool-btn">🔗 링크</button>
         <button class="tool-btn">🧾 인용구</button>
-        <button class="tool-btn">🧮 수식</button>
         <button class="tool-btn">📍 위치</button>
         <button class="tool-btn">😊 이모티콘</button>
-        <button class="tool-btn">💬 번역</button>
+        <div class="field">
+            <select id="cat" name="cat" class="select">
+                <option value="">오늘 나의 기분은?</option>
+                <option>기쁨</option>
+                <option>신남</option>
+                <option>우울</option>
+                <option>화남</option>
+                <option>미선택</option>
+            </select>
+        </div>
     </div>
 
     <!-- 글 작성 영역 -->
@@ -64,9 +70,9 @@
         <textarea placeholder="감성과 함께 나의 이야기를 기록해보세요."></textarea>
 
         <div class="btn-area">
-        <button type="submit" class="btn">발행하기</button>
-        <button type="button" class="btn save">저장하기</button>
-        <button type="reset" class="btn cancel" onclick="location.href='home.html'">취소</button>
+            <button type="submit" class="btn">발행하기</button>
+            <button type="button" class="btn save">저장하기</button>
+            <button class="btn cancel" onclick="location.href='home.html'">작성 취소</button>
         </div>
     </form>
     </main>
