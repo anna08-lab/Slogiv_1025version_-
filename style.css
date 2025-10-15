@@ -1483,3 +1483,59 @@ body > footer{
 /*프로필 이미지 해상도 개선*/
 .avatar { width: 42px; height: 42px; overflow:hidden; border-radius:50%; }
 .avatar img { object-fit: cover; }
+/* === [수정] 버튼 크기 및 폰트 강화 === */
+.btn-ghost.small {
+  padding: 8px 18px;
+  font-size: 1rem;
+  height: auto;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* === [수정] 모달 세분화 구조 === */
+#confirm-add:checked + .modal[data-modal="add"],
+#confirm-delete:checked + .modal[data-modal="delete"],
+#confirm-block:checked + .modal[data-modal="block"] {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.25s ease;
+}
+
+/* === [수정] 모달 내 아이디 실제 표시 === */
+.modal[data-modal="add"] h3 span::before,
+.modal[data-modal="delete"] h3 span::before,
+.modal[data-modal="block"] h3 span::before {
+  content: attr(data-username) " ";
+  color: #8ccfff;
+  font-weight: 700;
+}
+
+/* === [디자인 보완] 모달 카드 강조 === */
+.modal[data-modal="add"] .modal-card {
+  border: 1px solid rgba(144, 202, 249, 0.5);
+  box-shadow: 0 0 15px rgba(144, 202, 249, 0.3);
+}
+
+.modal[data-modal="delete"] .modal-card {
+  border: 1px solid rgba(255, 99, 99, 0.55);
+  box-shadow: 0 0 15px rgba(255, 99, 99, 0.4);
+}
+
+.modal[data-modal="block"] .modal-card {
+  border: 1px solid rgba(255, 150, 150, 0.45);
+  box-shadow: 0 0 12px rgba(255, 90, 90, 0.3);
+}
+/* === [모달 표시 규칙 추가] === */
+#add-blue:checked + .modal[data-modal="add"],
+#add-mint:checked + .modal[data-modal="add"],
+#delete-inseo:checked + .modal[data-modal="delete"],
+#delete-jun:checked + .modal[data-modal="delete"],
+#block-inseo:checked + .modal[data-modal="block"],
+#block-jun:checked + .modal[data-modal="block"] {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.25s ease;
+}
