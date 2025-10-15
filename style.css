@@ -802,6 +802,59 @@ body > footer{
     margin-top: 60px;
 }
 
+/* ===== Confirm Modal (JS 없이 동작) ===== */
+.modal-toggle{ position:absolute; width:0; height:0; opacity:0; pointer-events:none; }
+
+.modal{
+  position: fixed; inset: 0;
+  display: grid; place-items: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s ease;
+  z-index: 1200; /* 사이드바(1000) 위로 */
+}
+
+.modal-backdrop{
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.modal-card{
+  position: relative;
+  max-width: 520px; width: calc(100% - 32px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  box-shadow: 0 20px 60px rgba(0,0,0,.45), var(--shadow);
+  padding: 22px;
+  color: var(--ink);
+  text-align: left;
+}
+
+.modal-card h3{ margin: 0 0 8px; font-size: 20px; }
+.modal-card p { margin: 0 0 16px; color: var(--muted); }
+
+.modal-actions{
+  display: flex; justify-content: flex-end; gap: 10px;
+}
+
+/* 네온 레드 강조 버튼(예) */
+.btn.danger{
+  background: rgba(255,43,74,.18);
+  border-color: rgba(255,255,255,.22);
+}
+.btn.danger:hover{
+  background: linear-gradient(90deg, rgba(255,43,74,.32), rgba(79,211,255,.22));
+  box-shadow: 0 0 20px rgba(255,43,74,.35);
+}
+
+/* 토글 ON -> 모달 표시 */
+#confirm-cancel:checked + .modal{
+  opacity: 1;
+  pointer-events: auto;
+}
+
 /* 반응형 */
 @media (max-width: 560px){
     .write-editor{ margin: 28px 16px; padding: 24px; }
