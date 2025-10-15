@@ -8,20 +8,15 @@
 </head>
 
 <body>
-  <!-- 사이드바 토글 -->
   <input type="checkbox" id="menu-toggle" />
 
-  <!-- 헤더 -->
   <header class="site-header">
     <nav class="navbar">
       <div class="nav-left">
-        <label class="hamburger" for="menu-toggle" aria-label="사이드바 열기">
-          <span class="bars"></span>
-        </label>
+        <label class="hamburger" for="menu-toggle"><span class="bars"></span></label>
         <h3>Traces of Thoughts, Slog</h3>
       </div>
-
-      <nav class="nav" aria-label="주요 메뉴">
+      <nav class="nav">
         <a href="myblog.html">내 블로그</a>
         <a href="search.html">검색</a>
         <a href="notifications.html">알림</a>
@@ -29,31 +24,27 @@
     </nav>
   </header>
 
-  <!-- 사이드바 -->
-  <aside class="sidebar" aria-label="사이드바 메뉴">
+  <aside class="sidebar">
     <div class="sidebar-header">
       <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
-      <label for="menu-toggle" class="btn" role="button" aria-label="닫기">닫기</label>
+      <label for="menu-toggle" class="btn">닫기</label>
     </div>
     <nav class="sidebar-nav">
-      <a href="home.html"><img src="home_img.png" width="20" height="20" alt="">홈</a>
-      <a href="myblog.html"><img src="myblog_img.png" width="20" height="20" alt="">내 블로그</a>
-      <a href="write.html"><img src="write_img.png" width="20" height="20" alt="">글 작성</a>
-      <a href="search.html"><img src="search_img.png" width="20" height="20" alt="">검색</a>
-      <a href="neighbors.html"><img src="neighbors_img.png" width="20" height="20" alt="">이웃 관리</a>
-      <a href="notifications.html"><img src="notifications_img.png" width="20" height="20" alt="">알림</a>
-      <a href="authorizations.html"><img src="authorizations_img.png" width="20" height="20" alt="">로그인 / 회원가입</a>
+      <a href="home.html">홈</a>
+      <a href="myblog.html">내 블로그</a>
+      <a href="write.html">글 작성</a>
+      <a href="search.html">검색</a>
+      <a href="neighbors.html">이웃 관리</a>
+      <a href="notifications.html">알림</a>
+      <a href="authorizations.html">로그인 / 회원가입</a>
     </nav>
   </aside>
-  <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
+  <label class="overlay" for="menu-toggle"></label>
 
-  <!-- 메인 -->
   <main class="container" style="margin-top:40px;">
-    <h1>이웃 관리</h1>
-    <p class="muted">이웃을 추가하거나 내 목록을 관리하세요.</p>
 
-    <!-- 🔹 1. 이웃 추가 섹션 -->
-    <section style="margin-top:30px;">
+    <!-- 🔹 이웃 추가 -->
+    <section>
       <h1>이웃 추가</h1>
       <p class="muted">아이디로 검색하세요.</p>
       <div style="display:flex; gap:10px; margin-top:10px;">
@@ -61,16 +52,16 @@
         <a href="#" class="btn">검색</a>
       </div>
 
-      <!-- 🔹 검색 결과 -->
+      <!-- 검색 결과 -->
       <div style="margin-top:20px;">
-        <h1 style="margin-bottom:10px;">검색 결과</h1>
+        <h1>검색 결과</h1>
 
         <div class="notify-item">
           <div class="notify-bar neon-blue"></div>
           <div class="notify-content">
             <p>👤 <strong>@blue_sky</strong></p>
             <div class="notify-actions">
-              <label for="confirm-accept" class="btn-ghost small accept-btn">추가</label>
+              <label for="add-blue" class="btn-ghost small accept-btn">추가</label>
             </div>
           </div>
         </div>
@@ -80,81 +71,122 @@
           <div class="notify-content">
             <p>👤 <strong>@mint_leaf</strong></p>
             <div class="notify-actions">
-              <label for="confirm-accept" class="btn-ghost small accept-btn">추가</label>
+              <label for="add-mint" class="btn-ghost small accept-btn">추가</label>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 🔹 2. 나의 이웃 목록 -->
+    <!-- 🔹 나의 이웃 목록 -->
     <section style="margin-top:50px;">
-      <h1 id="neighbors">나의 이웃 목록</h1>
-      <p class="muted">등록된 이웃을 확인하고 관리하세요.</p>
+      <h1>나의 이웃 목록</h1>
 
-      <!-- 이웃 1 -->
       <div class="notify-item">
         <div class="notify-bar neon-yellow"></div>
         <div class="notify-content">
-          <p>👤 <strong>@dreamer</strong></p>
+          <p>👤 <strong>@dreamer_inseo</strong></p>
           <div class="notify-actions">
             <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
-            <label for="confirm-accept" class="btn-ghost small reject-btn">삭제</label>
-            <label for="confirm-reject" class="btn-ghost small reject-btn">차단</label>
+            <label for="delete-inseo" class="btn-ghost small reject-btn">삭제</label>
+            <label for="block-inseo" class="btn-ghost small reject-btn">차단</label>
           </div>
         </div>
       </div>
 
-      <!-- 이웃 2 -->
       <div class="notify-item">
         <div class="notify-bar neon-red"></div>
         <div class="notify-content">
-          <p>👤 <strong>@jun</strong></p>
+          <p>👤 <strong>@jun_kyu</strong></p>
           <div class="notify-actions">
             <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
-            <label for="confirm-accept" class="btn-ghost small reject-btn">삭제</label>
-            <label for="confirm-reject" class="btn-ghost small reject-btn">차단</label>
+            <label for="delete-jun" class="btn-ghost small reject-btn">삭제</label>
+            <label for="block-jun" class="btn-ghost small reject-btn">차단</label>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ===== 모달 영역 ===== -->
-
-  <!-- 추가/삭제 공용 모달 (수락 메시지) -->
-  <input type="checkbox" id="confirm-accept" class="modal-toggle" />
-  <div class="modal" data-modal="accept" aria-hidden="true">
-    <label for="confirm-accept" class="modal-backdrop" aria-hidden="true"></label>
-    <div class="modal-card" role="dialog" aria-modal="true">
-      <h3>이웃 추가를 수락하시겠습니까?</h3>
-      <p class="help">수락 시 목록에 추가됩니다.</p>
+  <!-- ===== 개별 모달들 ===== -->
+  <!-- ✅ 추가 모달 -->
+  <input type="checkbox" id="add-blue" class="modal-toggle" />
+  <div class="modal" data-modal="add">
+    <label for="add-blue" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@blue_sky에게 이웃 신청을 보낼까요?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html#neighbors" class="btn danger">예</a>
-        <label for="confirm-accept" class="btn">아니오</label>
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
 
-  <!-- 차단 모달 -->
-  <input type="checkbox" id="confirm-reject" class="modal-toggle" />
-  <div class="modal" data-modal="reject" aria-hidden="true">
-    <label for="confirm-reject" class="modal-backdrop" aria-hidden="true"></label>
-    <div class="modal-card" role="dialog" aria-modal="true">
-      <h3>선택한 이웃을 차단하시겠습니까?</h3>
-      <p class="help">차단 시 서로의 활동이 표시되지 않습니다.</p>
+  <input type="checkbox" id="add-mint" class="modal-toggle" />
+  <div class="modal" data-modal="add">
+    <label for="add-mint" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@mint_leaf에게 이웃 신청을 보낼까요?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html#neighbors" class="btn danger">예</a>
-        <label for="confirm-reject" class="btn">아니오</label>
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
 
-  <!-- 푸터 -->
+  <!-- ✅ 삭제 모달 -->
+  <input type="checkbox" id="delete-inseo" class="modal-toggle" />
+  <div class="modal" data-modal="delete">
+    <label for="delete-inseo" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@dreamer_inseo님을 삭제하시겠습니까?</h3>
+      <div class="modal-actions">
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
+      </div>
+    </div>
+  </div>
+
+  <input type="checkbox" id="delete-jun" class="modal-toggle" />
+  <div class="modal" data-modal="delete">
+    <label for="delete-jun" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@jun_kyu님을 삭제하시겠습니까?</h3>
+      <div class="modal-actions">
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ 차단 모달 -->
+  <input type="checkbox" id="block-inseo" class="modal-toggle" />
+  <div class="modal" data-modal="block">
+    <label for="block-inseo" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@dreamer님을 차단하시겠습니까?</h3>
+      <div class="modal-actions">
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
+      </div>
+    </div>
+  </div>
+
+  <input type="checkbox" id="block-jun" class="modal-toggle" />
+  <div class="modal" data-modal="block">
+    <label for="block-jun" class="modal-backdrop"></label>
+    <div class="modal-card">
+      <h3>@snow님을 차단하시겠습니까?</h3>
+      <div class="modal-actions">
+        <a href="neighbors.html" class="btn danger">예</a>
+        <a href="neighbors.html" class="btn">아니오</a>
+      </div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     © 2025 Slog Team — Designed by Park, Tak, Kim, Yoo
   </footer>
 </body>
 </html>
-
 
