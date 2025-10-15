@@ -693,6 +693,23 @@ border-color: rgba(255,255,255,.24);
     color: rgba(255,255,255,0.5);
 }
 
+.write-editor input[type="today"]{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.2);
+    color: var(--ink);
+    font-size: 14px;
+    padding: 15px;
+    margin-bottom: 30px;
+    outline: none;
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+.write-editor input[type="today"]:focus{
+    border-color: #9e7bff;
+    box-shadow: 0 0 10px #9e7bff55;
+}
+
 /* 버튼 영역 */
 .write-editor .btn-area{
     text-align: center;
