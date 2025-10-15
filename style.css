@@ -706,39 +706,75 @@ border-color: rgba(255,255,255,.24);
 /* 기본 버튼 (글쓰기 전용 스코프)
    — 전역 .btn을 건드리지 않도록 .write-editor로 한정 */
 .write-editor .btn{
-    border: none;
-    border-radius: 25px;
-    color: #fff;
-    padding: 12px 30px;
-    font-size: 16px;
-    font-weight: 700;
-    cursor: pointer;
-    margin: 0;
-    background: linear-gradient(90deg, #ff4b2b, #ff416c);
-    transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+    display:inline-block;
+    padding:12px 16px;
+    text-decoration:none;
+    color:var(--ink);
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.12);
+    background: none;
+    box-shadow: 0 0 18px rgba(220, 246, 255, 0.306);
+    font-weight:700;
+    transition: transform .15s ease,
+                box-shadow .25s ease,
+                background .25s ease,
+                border-color .25s ease,
+                filter .25s ease;
 }
 .write-editor .btn:hover{
-    transform: scale(1.05);
-    box-shadow: 0 0 10px #f08a8a, 0 0 20px #fca7ad;
-    filter: brightness(1.05);
+    transform: translateY(-1px) scale(1.02);
+    background: rgba(255, 136, 154, 0.505); /* 더 밝게 */
+    box-shadow: 0 0 18px rgba(255, 130, 149, 0.252);       /* 글로우 강화 */
+    border-color: rgba(255,255,255,.28);
+    filter: brightness(1.08) saturate(1.1);
 }
 
 /* 저장(파랑 계열) */
 .write-editor .btn.save{
-    background: linear-gradient(90deg, #4b79ff, #a8b6fc);
+    display:inline-block;
+    padding:12px 16px;
+    text-decoration:none;
+    color:var(--ink);
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.12);
+    background: none;
+    box-shadow: 0 0 18px rgba(220, 246, 255, 0.306);
+    font-weight:700;
+    transition: transform .15s ease,
+                box-shadow .25s ease,
+                background .25s ease,
+                border-color .25s ease,
+                filter .25s ease;
 }
 .write-editor .btn.save:hover{
-    box-shadow: 0 0 10px #988dfd, 0 0 20px #283eaf66;
+    transform: translateY(-1px) scale(1.02);
+    background: rgba(157, 231, 255, 0.257); /* 더 밝게 */
+    box-shadow: 0 0 18px rgba(147, 228, 255, 0.26);       /* 글로우 강화 */
+    border-color: rgba(255,255,255,.28);
+    filter: brightness(1.08) saturate(1.1);
 }
 
 /* 취소(유리 버튼) */
 .write-editor .btn.cancel{
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(255,255,255,0.22);
+    display:inline-block;
+    padding:12px 16px;
+    text-decoration:none;
+    color:var(--ink);
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.12);
+    background: none;
+    box-shadow: 0 0 18px rgba(220, 246, 255, 0.306);
+    font-weight:700;
+    transition: transform .15s ease,
+                box-shadow .25s ease,
+                background .25s ease,
+                border-color .25s ease,
+                filter .25s ease;
 }
 .write-editor .btn.cancel:hover{
-    box-shadow: 0 0 10px #cddcf9, 0 0 20px #aaa7fc;
-}
+    transform: translateY(-1px) scale(1.02);
+    background: rgba(225, 247, 255, 0.247); /* 더 밝게 */
+    box-shadow: 0 0 18px rgba(255, 243, 245, 0.368);}
 
 /* 푸터(글쓰기 페이지 하단 여백 느낌 맞춤) */
 body > footer{
@@ -759,30 +795,30 @@ body > footer{
 
 /* === Post Toolbar (필터/정렬) === */
 .post-toolbar{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  align-items:center;
-  justify-content:space-between;
-  padding:12px 14px;
-  border-radius: var(--radius);
-  border:1px solid rgba(255,255,255,.12);
-  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
-  box-shadow: var(--shadow);
-  margin-bottom: 12px; /* 목록과 간격 */
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 14px;
+    border-radius: var(--radius);
+    border:1px solid rgba(255,255,255,.12);
+    background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+    box-shadow: var(--shadow);
+    margin-bottom: 12px; /* 목록과 간격 */
 }
 .post-toolbar .toolbar-left,
 .post-toolbar .toolbar-right{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
 
 .post-toolbar .chip[aria-current="true"],
 .post-toolbar .chip.is-active{
-  outline:1px solid rgba(255,255,255,.28);
+    outline:1px solid rgba(255,255,255,.28);
 }
 
 /* 좁은 화면 대응 */
 @media (max-width:640px){
-  .post-toolbar{ gap:10px; }
-  .post-toolbar .toolbar-right{ margin-left:auto; }
+    .post-toolbar{ gap:10px; }
+    .post-toolbar .toolbar-right{ margin-left:auto; }
 }
 
 /* =========================================
