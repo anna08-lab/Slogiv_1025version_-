@@ -314,12 +314,6 @@ html,body{
     box-shadow: 0 0 16px rgba(79,211,255,.35);
 }
 
-/* demo cards colored edges */
-.card.neon-red{ border-color: rgba(255,43,74,.5); box-shadow:0 0 16px rgba(255,43,74,.28); }
-.card.neon-yellow{ border-color: rgba(255,212,0,.55); box-shadow:0 0 16px rgba(255,212,0,.28); }
-.card.neon-green{ border-color: rgba(61,255,141,.55); box-shadow:0 0 16px rgba(61,255,141,.28); }
-.card.neon-blue{ border-color: rgba(79,211,255,.55); box-shadow:0 0 16px rgba(79,211,255,.28); }
-
 .site-footer{
     margin-top:20px; padding:20px 20px; text-align:center;
     color:var(--muted);
@@ -339,6 +333,7 @@ a:focus-visible, button:focus-visible, .hamburger:focus-visible{
 .card.neon-yellow{ --accent: var(--neon-yellow); }
 .card.neon-green { --accent: var(--neon-green); }
 .card.neon-blue  { --accent: var(--neon-blue); }
+.card.--muted    { --accent: var(--muted); }
 
 /* 플립 컨테이너 */
 .card{
@@ -412,12 +407,6 @@ a:focus-visible, button:focus-visible, .hamburger:focus-visible{
     border-radius: var(--radius);
     overflow: visible;
 }
-
-/* 색상 연결: 각 카드의 --accent를 지정 */
-.card.neon-red   { --accent: var(--neon-red); }
-.card.neon-yellow{ --accent: var(--neon-yellow); }
-.card.neon-green { --accent: var(--neon-green); }
-.card.neon-blue  { --accent: var(--neon-blue); }
 
 .card-inner{
     position: relative;
