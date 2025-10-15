@@ -1471,3 +1471,15 @@ body > footer{
     transform: translateY(-1px);
     color: var(--ink);
 }
+
+
+
+/*10시 수정*/
+/* 게시글 관리 버튼(삭제, 비공개 전환) 글씨 크기 축소 */
+.post-actions a.link {
+  font-size: 0.85rem;     /* 더 작게 (기본의 약 85%) */
+  opacity: 0.9;           /* 살짝 은은하게 */
+}
+/*프로필 이미지 해상도 개선*/
+.avatar { width: 42px; height: 42px; overflow:hidden; border-radius:50%; }
+.avatar img { object-fit: cover; }
