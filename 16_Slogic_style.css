@@ -336,7 +336,7 @@ a:focus-visible, button:focus-visible, .hamburger:focus-visible{
 .card.neon-yellow{ --accent: var(--neon-yellow); }
 .card.neon-green { --accent: var(--neon-green); }
 .card.neon-blue  { --accent: var(--neon-blue); }
-.card.--muted    { --accent: var(--muted); }
+.card.muted    { --accent: var(--muted); }
 
 /* 플립 컨테이너 */
 .card{
