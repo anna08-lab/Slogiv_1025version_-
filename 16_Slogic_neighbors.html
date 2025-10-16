@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>이웃 관리 | Slog</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="16_Slogic_style.css" />
 </head>
 
 <body>
@@ -17,29 +17,31 @@
         <h3>Traces of Thoughts, Slog</h3>
       </div>
       <nav class="nav">
-        <a href="myblog.html">내 블로그</a>
-        <a href="search.html">검색</a>
-        <a href="notifications.html">알림</a>
+        <a href="16_Slogic_myblog.html">내 블로그</a>
+        <a href="16_Slogic_search.html">검색</a>
+        <a href="16_Slogic_notifications.html">알림</a>
       </nav>
     </nav>
   </header>
 
-  <aside class="sidebar">
-    <div class="sidebar-header">
-      <a class="logo" href="home.html"><span class="dot"></span> Slog</a>
-      <label for="menu-toggle" class="btn">닫기</label>
-    </div>
-    <nav class="sidebar-nav">
-      <a href="home.html">홈</a>
-      <a href="myblog.html">내 블로그</a>
-      <a href="write.html">글 작성</a>
-      <a href="search.html">검색</a>
-      <a href="neighbors.html">이웃 관리</a>
-      <a href="notifications.html">알림</a>
-      <a href="authorizations.html">로그인 / 회원가입</a>
-    </nav>
-  </aside>
-  <label class="overlay" for="menu-toggle"></label>
+  <!-- 사이드바 -->
+    <aside class="sidebar" aria-label="사이드바 메뉴">
+        <div class="sidebar-header">
+        <a class="logo" href="16_Slogic_home.html"><span class="dot"></span> Slog</a>
+        <label for="menu-toggle" class="btn" role="button" aria-label="닫기">닫기</label>
+        </div>
+        <nav class="sidebar-nav">
+        <a href="16_Slogic_home.html"><img src="16_home.png" width="20px" height="20px">홈</a>
+        <a href="16_Slogic_myblog.html"><img src="16_myblog.png" width="20px" height="20px">내 블로그</a>
+        <a href="16_Slogic_write.html"><img src="16_write.png" width="20px" height="20px">글 작성</a>
+        <a href="16_Slogic_search.html"><img src="16_search.png" width="20px" height="20px">검색</a>
+        <a href="16_Slogic_neighbors.html"><img src="16_neighbors.png" width="20px" height="20px">이웃 관리</a>
+        <a href="16_Slogic_notifications.html"><img src="16_notifications.png" width="20px" height="20px">알림</a>
+        <a href="16_Slogic_authorizations.html"><img src="16_authorizations.png" width="20px" height="20px">로그인 / 회원가입</a>
+        </nav>
+    </aside>
+
+    <label class="overlay" for="menu-toggle" aria-hidden="true"></label>
 
   <main>
     <section class="hero container">
@@ -89,7 +91,7 @@
         <div class="notify-content">
           <p>👤 <strong>@dreamer</strong></p>
           <div class="notify-actions">
-            <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
+            <a href="16_Slogic_myblog.html" class="btn-ghost small">블로그 보기</a>
             <label for="delete-inseo" class="btn-ghost small reject-btn">삭제</label>
             <label for="block-inseo" class="btn-ghost small reject-btn">차단</label>
           </div>
@@ -101,7 +103,7 @@
         <div class="notify-content">
           <p>👤 <strong>@snow</strong></p>
           <div class="notify-actions">
-            <a href="myblog.html" class="btn-ghost small">블로그 보기</a>
+            <a href="16_Slogic_myblog.html" class="btn-ghost small">블로그 보기</a>
             <label for="delete-jun" class="btn-ghost small reject-btn">삭제</label>
             <label for="block-jun" class="btn-ghost small reject-btn">차단</label>
           </div>
@@ -118,8 +120,8 @@
     <div class="modal-card">
       <h3>@blue_sky에게 이웃 신청을 보낼까요?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -130,8 +132,8 @@
     <div class="modal-card">
       <h3>@mint_leaf에게 이웃 신청을 보낼까요?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -143,8 +145,8 @@
     <div class="modal-card">
       <h3>@dreamer님을 삭제하시겠습니까?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -155,8 +157,8 @@
     <div class="modal-card">
       <h3>@snow님을 삭제하시겠습니까?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -168,8 +170,8 @@
     <div class="modal-card">
       <h3>@dreamer님을 차단하시겠습니까?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -180,8 +182,8 @@
     <div class="modal-card">
       <h3>@snow님을 차단하시겠습니까?</h3>
       <div class="modal-actions">
-        <a href="neighbors.html" class="btn danger">예</a>
-        <a href="neighbors.html" class="btn">아니오</a>
+        <a href="16_Slogic_neighbors.html" class="btn danger">예</a>
+        <a href="16_Slogic_neighbors.html" class="btn">아니오</a>
       </div>
     </div>
   </div>
@@ -191,4 +193,5 @@
   </footer>
 </body>
 </html>
+
 
