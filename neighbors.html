@@ -41,20 +41,22 @@
   </aside>
   <label class="overlay" for="menu-toggle"></label>
 
-  <main class="container" style="margin-top:40px;">
+  <main>
+    <section class="hero container">
+    <span class="neon-chip"><span class="b"></span>My Connections</span>
 
     <!-- 🔹 이웃 추가 -->
-    <section>
       <h1>이웃 추가</h1>
       <p class="muted">아이디로 검색하세요.</p>
-      <div style="display:flex; gap:10px; margin-top:10px;">
-        <input type="text" class="input" placeholder="아이디를 입력하세요." style="flex:1;">
-        <a href="#" class="btn">검색</a>
+      <div class="search-box">
+        <input type="text" placeholder="아이디를 입력하세요." />
+        <button type="search_btn">검색</button>
       </div>
 
+
       <!-- 검색 결과 -->
-      <div style="margin-top:20px;">
-        <h1>검색 결과</h1>
+      <div>
+        <h4>검색 결과</h4>
 
         <div class="notify-item">
           <div class="notify-bar neon-blue"></div>
@@ -79,8 +81,8 @@
     </section>
 
     <!-- 🔹 나의 이웃 목록 -->
-    <section style="margin-top:50px;">
-      <h1>나의 이웃 목록</h1>
+    <section>
+      <h2>현재 나의 이웃 목록</h2>
 
       <div class="notify-item">
         <div class="notify-bar neon-yellow"></div>
@@ -189,6 +191,3 @@
   </footer>
 </body>
 </html>
-
-
-
