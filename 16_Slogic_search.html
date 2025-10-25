@@ -69,11 +69,46 @@
             </div>
           </div>
 
-        <div class="row">
+
+          
+          
+<div class="row"
+     style="display:grid; grid-template-columns:repeat(2, minmax(260px, 1fr)); gap:16px; align-items:start;">
+  <!-- 태그 -->
+  <div class="field" style="margin:0;">
+    <!-- 라벨: 동일 라인 높이/하단 여백 통일 -->
+    <label for="q">태그</label>
+ 
+    <input id="tag" name="tag" class="input" type="text"
+           placeholder="#AI #BCI #일상 ..."
+           style="height:40px; padding:8px 12px; font-size:14px; line-height:22px; box-sizing:border-box; width:100%;" />
+    <!-- 안내문은 베이스라인 영향 없게 위 여백만 부여 -->
+    <p style="margin:6px 0 0; font-size:12px; opacity:.85;">여러 태그는 공백으로 구분하세요</p>
+  </div>
+
+  <!-- 카테고리 -->
+  <div class="field" style="margin:0;">
+    <label for="q">카테고리</label>
+   
+    <select id="cat" name="cat" class="select"
+            style="height:40px; padding:8px 12px; font-size:14px; line-height:22px; box-sizing:border-box; width:100%;">
+      <option value="">전체</option>
+      <option>일상</option>
+      <option>학습노트</option>
+      <option>프로젝트</option>
+      <option>리뷰</option>
+    </select>
+  </div>
+</div>
+
+
+
+        <!-- <div class="row">
           <div class="field">
             <label for="tag">태그</label>
             <input id="tag" name="tag" class="input" type="text" placeholder="#AI #BCI #일상 ..." />
-            <p class="help">여러 태그는 공백으로 구분하세요.</p>
+            <p style="font-size: 12px;">여러 태그는 공백으로 구분하세요</p>
+            
           </div>
           <div class="field">
             <label for="cat">카테고리</label>
@@ -85,7 +120,7 @@
               <option>리뷰</option>
             </select>
           </div>
-        </div>
+        </div> -->
 
         <div class="row">
           <div class="field">
